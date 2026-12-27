@@ -1,0 +1,76 @@
+﻿=== Infinix GT 30 Pro (X6873) - Android 16 Firmware Dump ===
+Build: X6873-16.3.0.165SP09(OP006PF001AZ)
+Android: 16 (SDK 36)
+Security Patch: 2026-11-05
+Chipset: MT6897 (Dimensity 8300 Ultra)
+Dumped: 2026-12-27
+Source: Phoenix Service Tool + ADB root (KernelSU)
+
+=== Partition Files ===
+
+Name                         SizeMB
+----                         ------
+apusys.img                        4
+audio_dsp.img                    16
+boot.img                         64
+boot_para.img                     1
+ccu.img                           4
+connsys_bt.img                    8
+connsys_gnss.img                  8
+connsys_wifi.img                  8
+dpm.img                           4
+dram_para.img                  28.5
+dtbo.img                          8
+efuse.img                       0.5
+expdb.img                       128
+flashinfo.img                    16
+frp.img                           1
+gpueb.img                         2
+gz.img                           32
+init_boot.img                     8
+lk.img                            8
+logo.img                         15
+mcf_ota.img                      32
+mcupm.img                         1
+md_sec.img                        8
+metadata.img                  70.97
+misc.img                        0.5
+modem.img                       200
+mrdump.img                      256
+MT6897_Android_scatter.txt     0.04
+mvpu_algo.img                    64
+nvcfg.img                        32
+nvdata.img                       80
+nvram.img                        64
+otp.img                          43
+para.img                        0.5
+persist.img                      48
+pi_img.img                        2
+preloader.img                     4
+preloader_raw.img                 4
+proinfo.img                       3
+protect1.img                      8
+protect2.img                      8
+pstore.img                      133
+pvmfw.img                         4
+scp.img                           6
+sec1.img                          2
+seccfg.img                        8
+spmfw.img                         1
+sspm.img                          2
+super.img                  12366.38
+tdfs.img                         56
+tee.img                           5
+tkv.img                           1
+tool_custom.ini                   0
+tranfs.img                   303.62
+transec.img                      56
+vb.img                            4
+vbmeta.img                        8
+vbmeta_system.img                 8
+vbmeta_vendor.img                 8
+vcp.img                           6
+vendor_boot.img                  64
+
+
+
